@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "chiron": "./src/chiron/graph.py:graph"
+  },
+  "env": ".env"
+}

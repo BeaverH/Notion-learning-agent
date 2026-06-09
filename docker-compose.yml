@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:18
+    container_name: chiron-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: chiron
+      POSTGRES_USER: chiron_app
+      POSTGRES_PASSWORD: chiron_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - chiron-postgres-data:/var/lib/postgresql/data
+      - ./scripts/init_postgres.sql:/docker-entrypoint-initdb.d/init_postgres.sql:ro
+
+volumes:
+  chiron-postgres-data:

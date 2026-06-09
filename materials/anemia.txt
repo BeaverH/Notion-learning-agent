@@ -1,0 +1,18 @@
+Anemia: A Comprehensive Overview
+
+Anemia is a medical condition characterized by a decrease in the total number
+of red blood cells or hemoglobin in the blood. Hemoglobin is the protein in red
+blood cells that carries oxygen from the lungs to body tissues. When hemoglobin
+or red blood cell levels are low, the body delivers less oxygen to tissues,
+which can cause fatigue, weakness, shortness of breath, dizziness, and pallor.
+
+Iron deficiency is a common cause of anemia because iron is needed to make
+hemoglobin. However, anemia is not always the same as low iron. Other causes
+include blood loss, vitamin B12 or folate deficiency, chronic disease, bone
+marrow problems, and inherited red blood cell disorders.
+
+Basic diagnostic reasoning often starts with a complete blood count, also
+called a CBC. A CBC can show hemoglobin, hematocrit, and red blood cell count.
+Additional tests, such as iron studies, B12 and folate levels, or reticulocyte
+count, may help identify the cause. Symptoms should be interpreted together
+with lab findings rather than used alone to diagnose anemia.
